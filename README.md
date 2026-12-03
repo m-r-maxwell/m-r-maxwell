@@ -19,4 +19,4 @@ I’m a software engineer who usually reaches for Go or Python. Most of these pr
 | **[Seed](https://github.com/m-r-maxwell/seed)** | Generates repeatable test data in Python, with configurable fields and rules. |
 | **[TinyArena](https://github.com/m-r-maxwell/tinyarena)** | A Vampire Survivors-inspired prototype I built to learn Godot. |
 | **[Irish Word of the Day](https://github.com/m-r-maxwell/irish-word-of-the-day)** | A Go scraper that emails me a new Irish word every day. |
-| **[Recipes](https://github.com/m-r-maxwell/recipes)** | My gluten-free recipe archive, built with Hugo and a theme I made for it. |
+| **[Recipes](https://github.com/m-r-maxwell/recipes)** | My gluten-free recipe archive, built with Hugo and a theme I made for it. [Browse recipes →](https://m-r-maxwell.github.io/recipes/) |
